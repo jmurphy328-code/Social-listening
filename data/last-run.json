@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-25T16:35:37Z",
+  "ran_at": "2026-12-26T15:42:10Z",
   "projects": [
     {
       "slug": "the-odyssey",
@@ -20,13 +20,13 @@
         },
         "mastodon": {
           "status": "ok",
-          "found": 215,
-          "new": 7
+          "found": 217,
+          "new": 3
         },
         "lemmy": {
           "status": "ok",
-          "found": 100,
-          "new": 4
+          "found": 99,
+          "new": 1
         },
         "tumblr": {
           "status": "skipped",
@@ -34,17 +34,17 @@
         },
         "news": {
           "status": "partial",
-          "found": 280,
+          "found": 132,
           "new": 0,
-          "note": "29 of 36 date ranges missed (api.gdeltproject.org answered 429); they are asked again next run"
+          "note": "33 of 36 date ranges missed (api.gdeltproject.org answered 429); they are asked again next run"
         },
         "wikipedia": {
           "status": "ok",
-          "found": 542,
-          "new": 2
+          "found": 543,
+          "new": 1
         }
       },
-      "total": 5248
+      "total": 5252
     },
     {
       "slug": "spider-man-brand-new-day",
@@ -66,12 +66,12 @@
         "mastodon": {
           "status": "ok",
           "found": 264,
-          "new": 7
+          "new": 1
         },
         "lemmy": {
           "status": "ok",
-          "found": 11,
-          "new": 0
+          "found": 12,
+          "new": 1
         },
         "tumblr": {
           "status": "skipped",
@@ -79,17 +79,17 @@
         },
         "news": {
           "status": "partial",
-          "found": 711,
+          "found": 500,
           "new": 0,
-          "note": "29 of 36 date ranges missed (api.gdeltproject.org answered 429); they are asked again next run"
+          "note": "31 of 36 date ranges missed (api.gdeltproject.org answered 429); they are asked again next run"
         },
         "wikipedia": {
           "status": "ok",
-          "found": 542,
-          "new": 2
+          "found": 543,
+          "new": 1
         }
       },
-      "total": 3617
+      "total": 3619
     },
     {
       "slug": "obsession",
@@ -111,12 +111,12 @@
         "mastodon": {
           "status": "ok",
           "found": 146,
-          "new": 12
+          "new": 0
         },
         "lemmy": {
           "status": "ok",
           "found": 51,
-          "new": 4
+          "new": 0
         },
         "tumblr": {
           "status": "skipped",
@@ -124,14 +124,14 @@
         },
         "news": {
           "status": "partial",
-          "found": 15,
+          "found": 16,
           "new": 0,
           "note": "25 of 32 date ranges missed (api.gdeltproject.org answered 429); they are asked again next run"
         },
         "wikipedia": {
           "status": "ok",
-          "found": 474,
-          "new": 2
+          "found": 475,
+          "new": 1
         }
       },
       "total": 681
